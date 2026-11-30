@@ -1,5 +1,6 @@
-// @kontent-ai/delivery-sdk v16
 // Note: Filters work with codenames of the tags.
+
+// @kontent-ai/delivery-sdk v16
 // Gets items tagged with one specific tag
 const itemsByTag = await deliveryClient.items()
   .containsFilter('elements.tags', ['kontent_ai'])
@@ -16,7 +17,6 @@ const itemsByAnyTag = await deliveryClient.items()
   .toPromise();
 
 // @kontent-ai/delivery-sdk v17
-// Note: Filters work with codenames of the tags.
 // Gets items tagged with one specific tag
 const itemsByTag = await deliveryClient.listContentItems({
   filters: [{ property: 'elements.tags', operator: 'contains', value: 'kontent_ai' }]

@@ -24,7 +24,7 @@ if (isHomepage(item)) {
 }
 
 // @kontent-ai/delivery-sdk v17
-import { createDeliveryClient } from "@kontent-ai/delivery-sdk";
+import { createDeliveryClient, isContentItemOfType } from "@kontent-ai/delivery-sdk";
 
 // Initializes the Delivery client with the `TypedClientSchema` and `TypedItem` types which improve type safety
 // on codenames, filters, and responses
@@ -42,12 +42,12 @@ const homepageItems = (
 
 // Gets an item by codename from Kontent.ai. The item is typed as a union of all your models (`TypedItem`)
 // because its type isn't known before the item is retrieved. To narrow the item to a specific model,
-// use generated type guards, such as:
+// use the `isContentItemOfType` type guard:
 const item = (
   await deliveryClient.fetchContentItem({ codename: "hello_headless_world" }).fetch()
 ).payload.item;
 
-if (isHomepageItem(item)) {
+if (isContentItemOfType(item, "homepage")) {
   // At this point, the item's type is known, allowing safe and straightforward access to its properties.
   const headline = item.elements.headline.value;
 }
