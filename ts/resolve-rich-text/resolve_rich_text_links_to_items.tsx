@@ -57,7 +57,6 @@ import { PortableTextReactResolvers } from "@kontent-ai/rich-text-resolver-react
 import { React, ReactNode } from "react";
 
 import { ProductLink } from "../components";
-import { contentTypes } from "../models";
 
 // Metadata of a content item linked from rich text
 type RichTextLink = Elements.RichText["links"][string];
@@ -71,7 +70,7 @@ type ContentItemLinkProps = {
 const ContentItemLink: React.FC<ContentItemLinkProps> = (props) => {
   // Use different resolution logic based on the content type
   switch (props.link.type) {
-    case contentTypes.product.codename:
+    case "product":
       return (
         <ProductLink
           itemCodename={props.link.codename}

@@ -42,7 +42,6 @@ import { PortableTextReactResolvers } from "@kontent-ai/rich-text-resolver-react
 import { React } from "react";
 
 import { CalloutComponent } from "../components/shared/richText/Callout";
-import { contentTypes } from "../models";
 
 const createRichTextResolver = (element: Elements.RichText): PortableTextReactResolvers => ({
   types: {
@@ -60,8 +59,7 @@ const createRichTextResolver = (element: Elements.RichText): PortableTextReactRe
 
       // Renders the component or content item based on its type
       switch (componentOrItem.system.type) {
-        // Tip: Generate models at https://kontent.ai/learn/strongly-typed-models
-        case contentTypes.callout.codename:
+        case "callout":
           return <CalloutComponent item={componentOrItem} />;
         default:
           return (
