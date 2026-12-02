@@ -1,6 +1,6 @@
-// Tip: Find more about JS/TS SDKs at https://kontent.ai/learn/javascript
+// This sample shows the same task in Delivery SDK v16 and v17. Use the code that matches your version.
 
-// @kontent-ai/delivery-sdk v16
+// ======== @kontent-ai/delivery-sdk v16 ========
 import { createDeliveryClient } from '@kontent-ai/delivery-sdk';
 
 const deliveryClient = createDeliveryClient({
@@ -12,7 +12,7 @@ const response = await deliveryClient.itemUsedIn("my_article")
     .type('article')
     .toAllPromise();
 
-// @kontent-ai/delivery-sdk v17
+// ======== @kontent-ai/delivery-sdk v17 ========
 import { createDeliveryClient } from '@kontent-ai/delivery-sdk';
 
 const deliveryClient = createDeliveryClient({

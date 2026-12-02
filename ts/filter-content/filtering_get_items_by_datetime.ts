@@ -1,6 +1,8 @@
+// This sample shows the same task in Delivery SDK v16 and v17. Use the code that matches your version.
+
 // Note: Date & time element values are provided by users and stored with minute precision. The system.last_modified value reflects Last content change to an item and is stored with ms precision.
 
-// @kontent-ai/delivery-sdk v16
+// ======== @kontent-ai/delivery-sdk v16 ========
 // Gets items modified after April 9 2020, 9 am UTC+0
 const itemsModifiedGt = await deliveryClient.items()
   .greaterThanFilter('system.last_modified', '2020-05-09T09:00:00.000000Z')
@@ -21,7 +23,7 @@ const itemsModifiedLte = await deliveryClient.items()
   .lessThanOrEqualFilter('elements.release_date', '2020-05-05T10:30:00Z')
   .toPromise();
 
-// @kontent-ai/delivery-sdk v17
+// ======== @kontent-ai/delivery-sdk v17 ========
 // Gets items modified after April 9 2020, 9 am UTC+0
 const itemsModifiedGt = await deliveryClient.listContentItems({
   filters: [{ property: 'system.last_modified', operator: 'gt', value: '2020-05-09T09:00:00.000000Z' }]

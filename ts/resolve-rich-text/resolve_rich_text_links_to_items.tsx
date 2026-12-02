@@ -1,4 +1,6 @@
-// @kontent-ai/delivery-sdk v16
+// This sample shows the same task in Delivery SDK v16 and v17. Use the code that matches your version.
+
+// ======== @kontent-ai/delivery-sdk v16 ========
 import { Elements, ILink } from "@kontent-ai/delivery-sdk";
 import { PortableTextReactResolvers } from "@kontent-ai/rich-text-resolver-react";
 import { React, ReactNode } from "react";
@@ -51,7 +53,7 @@ const createRichTextResolver = (element: Elements.RichTextElement): PortableText
   },
 });
 
-// @kontent-ai/delivery-sdk v17
+// ======== @kontent-ai/delivery-sdk v17 ========
 import { Elements } from "@kontent-ai/delivery-sdk";
 import { PortableTextReactResolvers } from "@kontent-ai/rich-text-resolver-react";
 import { React, ReactNode } from "react";

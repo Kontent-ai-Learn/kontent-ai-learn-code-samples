@@ -1,4 +1,6 @@
-// @kontent-ai/delivery-sdk v16
+// This sample shows the same task in Delivery SDK v16 and v17. Use the code that matches your version.
+
+// ======== @kontent-ai/delivery-sdk v16 ========
 // Gets a list of items where the 'my_page' item is used in the 'navigation' element
 const itemsLinkedToPage = await deliveryClient.items()
   .containsFilter('elements.navigation', ['my_page'])
@@ -19,7 +21,7 @@ const itemsLinkedToSubpages = await deliveryClient.items()
 .anyFilter('elements.subpages', ['travel_insurance', 'car_insurance'])
 .toPromise();
 
-// @kontent-ai/delivery-sdk v17
+// ======== @kontent-ai/delivery-sdk v17 ========
 // Gets a list of items where the 'my_page' item is used in the 'navigation' element
 const itemsLinkedToPage = await deliveryClient.listContentItems({
   filters: [{ property: 'elements.navigation', operator: 'contains', value: 'my_page' }]
