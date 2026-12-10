@@ -1,0 +1,11 @@
+curl --request POST \
+  --url https://manage.kontent.ai/v2/subscriptions/KONTENT_AI_SUBSCRIPTION_ID/projects \
+  --header 'Authorization: Bearer KONTENT_AI_SUBSCRIPTION_API_KEY' \
+  --header 'Content-type: application/json' \
+  --data '
+{
+  "name": "Sample project",
+  "datacenter": {
+    "id": "eu-01"
+  }
+}'
