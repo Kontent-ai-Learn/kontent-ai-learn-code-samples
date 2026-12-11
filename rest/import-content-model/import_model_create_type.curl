@@ -1,5 +1,5 @@
-curl--request POST\
---url https: //manage.kontent.ai/v2/projects/KONTENT_AI_ENVIRONMENT_ID/types \
+curl --request POST \
+--url https://manage.kontent.ai/v2/projects/KONTENT_AI_ENVIRONMENT_ID/types \
   --header 'Authorization: Bearer KONTENT_AI_MANAGEMENT_API_KEY'\
   --header 'Content-type: application/json'\
   --data '
@@ -26,7 +26,7 @@ curl--request POST\
       "type": "text",
       "content_group": {
         "external_id": "content"
-      }
+      },
       "default": {
         "global": {
           "value": "This is the default value of the text element."
